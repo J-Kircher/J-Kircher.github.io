@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/tryit/marketsNow/static/css/main.00557f15.css",
-    "main.js": "/tryit/marketsNow/static/js/main.51b12c8a.js",
+    "main.css": "/tryit/marketsNow/static/css/main.1f1ac9d5.css",
+    "main.js": "/tryit/marketsNow/static/js/main.e3117903.js",
     "static/js/453.69bbe9b4.chunk.js": "/tryit/marketsNow/static/js/453.69bbe9b4.chunk.js",
     "index.html": "/tryit/marketsNow/index.html",
-    "main.00557f15.css.map": "/tryit/marketsNow/static/css/main.00557f15.css.map",
-    "main.51b12c8a.js.map": "/tryit/marketsNow/static/js/main.51b12c8a.js.map",
+    "main.1f1ac9d5.css.map": "/tryit/marketsNow/static/css/main.1f1ac9d5.css.map",
+    "main.e3117903.js.map": "/tryit/marketsNow/static/js/main.e3117903.js.map",
     "453.69bbe9b4.chunk.js.map": "/tryit/marketsNow/static/js/453.69bbe9b4.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.00557f15.css",
-    "static/js/main.51b12c8a.js"
+    "static/css/main.1f1ac9d5.css",
+    "static/js/main.e3117903.js"
   ]
 }
